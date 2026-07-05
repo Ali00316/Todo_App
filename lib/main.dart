@@ -8,7 +8,7 @@ void main() async{
   WidgetsFlutterBinding.ensureInitialized();
   var db = DatabaseConnect();
   await db.insertTodo(Todo(id: 1, title: 'My first data', creationDate: DateTime.now(), isChecked: false));
-  print(await db.getTodo());
+  //print(await db.getTodo());
   runApp(const MyApp());
   
 }
